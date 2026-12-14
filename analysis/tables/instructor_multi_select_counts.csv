@@ -1,0 +1,15 @@
+item,option,n,of
+I4,It consumes too much classroom time,3,3
+I4,Students' names are missed during recording,3,3
+I4,Correcting attendance mistakes is difficult,2,3
+I4,Students are incorrectly marked absent or present,1,3
+I4,Attendance sheets may be lost or damaged,1,3
+I8,Fast attendance recording,3,3
+I8,Automatic attendance record storage,3,3
+I8,Access to attendance history and reports,2,3
+I8,Immediate confirmation of recorded attendance,2,3
+I8,Easy correction of attendance mistakes,1,3
+I8,Ability to manage large classes efficiently,1,3
+I9,Internet connectivity problems,3,3
+I9,Technical failures or system downtime,3,3
+I9,Privacy and security of student records,2,3

@@ -1,272 +1,339 @@
 # Assessing the Challenges of Manual Attendance Management and the Potential Benefits of Digital Attendance Systems
 
-## Title Page
-
-**College of Natural and Computational Science**  
-**Department of Information Science**  
+**Addis Ababa University**  
+College of Natural and Computational Sciences  
+Department of Information Science
 
 **Research and Technical Writing Group Assignment**
 
-**Group members:**  
-Tedros Meresa — UGR/2084/17  
-Yoseph Legesse — UGR/3354/17  
-Fanuel Negasi — UGR/5201/17  
-Israel Tsegaye — UGR/2424/17  
-Fraol Terefe — UGR/5582/17
+**Prepared by:**
+- Tedros Meresa — UGR/2084/17
+- Yoseph Legesse — UGR/3354/17
+- Fanuel Negasi — UGR/5201/17
+- Israel Tsegaye — UGR/2424/17
+- Fraol Terefe — UGR/5582/17
 
 **Instructor:** Dr. Ermias Abebe  
-**Submission date:** December 13, 2026
+**Date:** December 2026
 
-# Abstract
+---
 
-This mixed-method study will assess the challenges associated with manual attendance management and the perceived benefits and barriers of digital attendance systems at Addis Ababa University (AAU). The study uses a descriptive cross-sectional design with questionnaires, interviews, and classroom observations. Approximately 60–100 students and 5–10 instructors from selected departments are planned participants. Convenience sampling will be used for students, while purposive sampling will support instructor selection. Quantitative responses will be summarized using frequencies, percentages, and mean Likert-scale scores. Qualitative responses and classroom observations will be examined thematically and supported by anonymized evidence. The findings are intended to inform practical decisions concerning instructional time, record accuracy, attendance fraud, privacy, internet access, cost, accessibility, and user acceptance. No empirical results are claimed in this draft until actual data collection, pilot testing, verification, and analysis are complete.
+## Abstract
 
-# 1. Introduction
+This study examined students’ experiences with manual attendance management and their views on digital attendance systems at Addis Ababa University (AAU). A descriptive, cross-sectional approach was used. The main quantitative data came from questionnaires completed by 60 students, while a separate questionnaire collected responses from three instructors. Student questionnaire data were summarized using frequencies and percentages, and open-ended answers were grouped into themes. Instructor responses were reviewed descriptively because the number of responses was small. The findings show that 43.3% of students said attendance usually takes more than ten minutes per class. Other reported problems included missing or unavailable attendance sheets, recording errors, and difficulty correcting mistakes. In addition, 45.0% said they had been marked absent despite attending. A total of 76.7% preferred either a digital attendance method or a combination of digital and manual methods. Internet connectivity and technical failure were the most frequently reported implementation concerns. The results reflect the experiences of the respondents and do not prove that a digital system would automatically reduce time or errors. A carefully tested system, supported by reliable procedures, privacy safeguards, and a manual backup, may address some of the reported problems.
 
-## 1.1 Background
+**Keywords:** attendance management, manual attendance, digital attendance, instructional time, Addis Ababa University
 
-Attendance management is part of the administrative processes supporting teaching and learning. Traditional practices, including name calling and paper or sign-in sheets, can require instructional time and produce incomplete or inaccurate records. Large classrooms may increase these difficulties.
+---
 
-Digital attendance systems such as QR codes and RFID systems offer possible improvements in processing speed and record quality. However, technology adoption may be affected by internet availability, device access, cost, privacy, technical support, accessibility, and user acceptance. A context-aware assessment is therefore required before recommending a digital solution for AAU.
+## 1. Introduction
 
-## 1.2 Problem Statement
+### 1.1 Background of the Study
 
-Manual attendance management may contribute to instructional time loss, administrative workload, record inaccuracies, difficulties correcting information, and attendance fraud. Digital alternatives may address these problems, but their feasibility is uncertain without evidence about stakeholder needs and implementation barriers. This study addresses that gap in selected AAU departments.
+Attendance recording is a routine part of university administration. In many classes, instructors use paper sheets, sign-in lists, or name calling to record who is present. These methods are familiar and do not require specialized equipment, but they can take time and may lead to missing entries, recording mistakes, or difficulty correcting a record after class.
 
-## 1.3 Research Questions
+Digital attendance systems offer another way to record attendance. Depending on how they are designed, they may use QR codes, cards, or other verification methods. Such systems may make recording and retrieving information easier, but they also introduce questions about internet access, device availability, privacy, technical support, and what happens when the system is unavailable. For this reason, the suitability of a digital system should be considered in light of the experiences and needs of the people who would use it.
 
-1. What challenges do students and instructors report in manual attendance recording?
-2. How do participants perceive the effect of manual attendance on instructional time and academic efficiency?
-3. To what extent do students and instructors accept digital attendance systems?
-4. What implementation barriers should AAU address when adopting digital attendance?
+### 1.2 Statement of the Problem
 
-## 1.4 Objectives
+Manual attendance management can interrupt classroom activities and create extra work for instructors. Students may also experience problems when their names are missed, their attendance is recorded incorrectly, or a mistake is difficult to correct. Although digital attendance systems may help address some of these issues, they are not automatically effective in every setting. Their usefulness depends on reliable infrastructure, appropriate procedures, user acceptance, and protection of student information.
 
-### Main Objective
+The study therefore examines the challenges reported by students and instructors at AAU and considers the benefits and concerns associated with possible digital attendance arrangements.
+
+### 1.3 Research Questions
+
+1. What challenges do students and instructors report when attendance is recorded manually?
+2. How do participants describe the effect of manual attendance on classroom time and learning activities?
+3. How do students and instructors view the possible use of digital attendance systems?
+4. What concerns should AAU consider before introducing a digital attendance system?
+
+### 1.4 Objectives of the Study
+
+#### 1.4.1 Main Objective
 
 To assess the challenges of manual attendance management and the potential benefits of digital attendance systems at Addis Ababa University.
 
-### Specific Objectives
+#### 1.4.2 Specific Objectives
 
-1. Identify major challenges of manual attendance recording.
-2. Examine its perceived impact on instructional time and academic efficiency.
-3. Assess student and instructor acceptance of digital attendance.
-4. Identify barriers and recommend practical solutions.
+1. To identify the main difficulties students and instructors experience with manual attendance recording.
+2. To examine participants’ views on how attendance-taking affects classroom time and learning activities.
+3. To assess students’ and instructors’ views about digital attendance systems.
+4. To identify possible barriers to implementation and suggest practical recommendations.
 
-# 2. Research Methodology
+---
 
-## 2.1 Research Design
+## 2. Research Methodology
 
-A descriptive cross-sectional mixed-method design will be used. The quantitative component examines reported experiences and attitudes. The qualitative component explains context, reasons, and implementation concerns through interviews and observations.
+### 2.1 Research Design
 
-## 2.2 Study Setting and Population
+The study used a descriptive, cross-sectional approach. It brought together quantitative questionnaire responses and a small amount of qualitative information from open-ended questions. The quantitative data describe how often particular experiences and opinions were reported. The open-ended answers provide additional context about the features and concerns participants considered important.
 
-The study will be conducted in selected departments at Addis Ababa University. The target population is students and instructors who have experience with manual or digital attendance processes.
+The study was not an experiment and did not test a digital attendance system in operation.
 
-## 2.3 Sample and Sampling
+### 2.2 Study Setting and Participants
 
-The proposal anticipates approximately 60–100 student participants and 5–10 instructor participants. Student respondents will be selected through convenience sampling. Instructors will be selected purposively based on teaching responsibility and experience with attendance systems.
+The study focused on students and instructors at Addis Ababa University. The student dataset contains 60 responses collected in December 2026. A separate instructor questionnaire contains three responses. These are the actual response totals found in the supplied project data; they should not be confused with the larger target sample described in the research proposal.
 
-## 2.4 Data Collection Instruments
+### 2.3 Sampling and Sample Size
 
-The instruments include a student questionnaire, an instructor questionnaire, a semi-structured interview guide, and a classroom observation checklist. The interview and open-response codebook will guide thematic analysis.
+The student responses were obtained through a convenience approach, meaning that participants were recruited based on availability and willingness to respond. The instructor responses were also limited to those who completed the questionnaire.
 
-## 2.5 Pilot Study
+The resulting sample is useful for describing the views of these respondents, but it is not a statistically representative sample of all AAU students or instructors.
 
-A small pilot is to be conducted with 5–8 participants. Researchers will evaluate item clarity, completion time, missing topics, leading language, and technical feasibility. Changes will be documented in a revision log.
+### 2.4 Data Collection Instruments
 
-## 2.6 Data Collection Procedure
+The project files include a student attendance questionnaire, an instructor questionnaire, an interview guide, and a classroom observation checklist. The student survey dataset contains 16 questions, including fixed-response and open-ended items. The instructor questionnaire contains 10 questions about current attendance practices, time spent recording attendance, difficulties, errors, correction processes, useful digital features, and implementation concerns.
 
-After confirming consent and permission, the team will distribute questionnaires, conduct authorized interviews, and observe agreed classroom sessions without recording personal identifiers. Participation is voluntary.
+The repository also contains interview and observation instruments; however, no completed interview transcripts or classroom observation records were found among the supplied data. Therefore, this report does not present interview or observation findings.
 
-## 2.7 Data Analysis
+### 2.5 Pilot Study and Questionnaire Revision
 
-Questionnaire data will be summarized with frequencies, percentages, and mean values for each Likert item. Results will be compared between students and instructors where response numbers are sufficient. Interview and open-response data will be coded into categories in the provided codebook. Two researchers will independently test the codebook on a subset and resolve differences.
+The pilot-testing report states that the student questionnaire was tested with 10 students. The purpose was to check whether the questions were clear, relevant, and reasonably easy to complete. Three students said that putting all questions on one page made the form look unappealing and boring, so the questionnaire was reorganized into four pages with approximately four questions per page. More than five students felt that the questionnaire was too long, which led the team to review overlapping or low-value questions. The pilot report records that the original 20-question questionnaire was reduced to 16 questions.
 
-## 2.8 Reliability and Validity
+The pilot documents also record two specific decisions: the question about attendance causing a delay in starting a lesson was marked for removal because attendance sheets were usually passed around after a lesson had started; and the question about confidence in the accuracy of manual records was marked for removal because proxy signing could make responses predictable. However, the supplied 16-question survey dataset still contains both topics as Questions 7 and 11. This is a mismatch between the pilot revision record and the questionnaire used to collect the main student responses.
 
-The questionnaire will be reviewed for item clarity and alignment with objectives. Pilot feedback will support revisions. Qualitative trustworthiness will be supported through a codebook, audit trail, dual coding where feasible, and reporting of anonymized evidence. Quantitative and qualitative findings will be triangulated.
+The two items are therefore included when reporting the collected data, but the group should verify the final Google Form and revise the instrument record before submission. The four additional weak-question examples in the revision document are separate candidates, not the four questions removed from the original questionnaire.
 
-## 2.9 Ethical Considerations
+### 2.6 Data Collection Procedure
 
-The study will use voluntary participation, informed consent, anonymization, secure data storage, and minimal data collection. Identifiable raw information must remain outside the public repository. Public sharing will occur only after data are cleaned and anonymized.
+The supplied student responses are dated December 12, 2026, and the three instructor responses are dated December 14, 2026. The questionnaires asked participants to report their experiences and preferences. The analysis used anonymized respondent codes in the cleaned student dataset.
 
-# 3. Results
+No claim is made here that classroom observations or interviews were completed, because completed records for those activities were not present in the supplied project folder.
 
-## 3.1 Sample Characteristics
+### 2.7 Data Analysis
 
-The study collected responses from 60 students at Addis Ababa University. All responses were valid and included in the analysis. The sample consisted primarily of Year III students (73.3%), with smaller proportions from Year II (13.3%), Year IV (10.0%), Year I (1.7%), and Year V or above (1.7%). Most respondents attend classes 3–4 days per week (53.3%) or 5 days per week (26.7%).
+The student responses were summarized using counts and percentages. Where relevant, the report also presents mean scores for five-point response scales and selected 95% confidence intervals. Multiple-response items were treated as such, so their percentages do not necessarily add to 100%. Open-ended responses to the final student question were grouped into themes.
 
-## 3.2 Current Attendance Practices
+The instructor questionnaire was summarized using counts out of three responses. Because this number is small, the results are presented as descriptive indications rather than general conclusions.
 
-Paper-based methods dominate current practice. The majority of respondents (56.7%) reported that attendance is recorded using paper attendance sheets, while 18.3% use sign-in lists, 18.3% experience varying methods depending on the instructor, 5.0% have instructors call names, and only 1.7% use a digital system.
+### 2.8 Ethical Considerations
 
-Attendance-taking time is substantial. Nearly half of respondents (43.3%) reported that attendance takes more than 10 minutes per class, while 23.3% reported it varies significantly. Only 18.3% reported it takes 2–5 minutes, 10.0% reported 6–10 minutes, and 5.0% reported less than 2 minutes.
+The project ethics statement specifies voluntary participation, informed consent, minimal collection of personal information, anonymization, and secure storage. The report does not claim that a separate institutional ethics approval was granted, because the supplied ethics statement says that institutional or instructor review requirements should be completed before data collection.
 
-## 3.3 Challenges with Manual Attendance (Research Question 1)
+The group should confirm the actual consent and approval arrangements and state only what was completed.
 
-Respondents identified multiple difficulties with manual attendance systems. The most commonly reported challenges were:
+---
 
-- Attendance takes too much class time (41.7%)
-- Attendance sheets are sometimes lost or unavailable (38.3%)
-- Another student's attendance may be recorded incorrectly (36.7%)
-- It is difficult to correct attendance mistakes (30.0%)
-- My name is sometimes missed (26.7%)
+## 3. Results and Findings
 
-Notably, 26.7% reported they had not experienced any difficulties, suggesting variation in experience across different classes or instructors.
+### 3.1 Student Respondent Characteristics
 
-## 3.4 Impact on Instructional Time and Academic Efficiency (Research Question 2)
+The student dataset contains 60 valid responses. Most respondents were in Year III (44 students, 73.3%). Eight respondents (13.3%) were in Year II, six (10.0%) were in Year IV, and one respondent each (1.7%) was in Year I and Year V or above. The sample is therefore concentrated in Year III, which should be kept in mind when interpreting the results.
 
-Attendance interruption frequency varied: 33.3% reported it rarely interrupts the beginning of class, 26.7% reported sometimes, 20.0% reported often, 11.7% reported never, and 8.3% reported very often. The mean Likert score for interruption frequency was 2.8 on a 5-point scale (1=Never, 5=Very often).
+![Figure 1. Student respondents by academic year](../analysis/figures/fig1_year.png)
 
-Regarding perceived impact on learning time, responses were mixed: 28.3% reported manual attendance affects their learning time "not at all," 28.3% reported "moderately," 23.3% reported "slightly," 11.7% reported "significantly," and 8.3% reported "very significantly." The mean score was 2.48 on a 5-point scale (1=Not at all, 5=Very significantly).
+*Figure 1. Student respondents by academic year (N = 60).*
 
-Delays in starting lessons were also reported. Thirty percent (30.0%) reported they have occasionally experienced attendance-caused delays, 26.7% rarely, 18.3% never, 13.3% frequently, and 11.7% were not sure.
+### 3.2 Current Attendance Recording Practices
 
-## 3.5 Record Accuracy and Correction Difficulties
+Paper-based attendance was the most common method reported by students. Thirty-four respondents (56.7%) said that a paper attendance sheet was usually used. Eleven (18.3%) reported a sign-in list, another 11 (18.3%) said the method depended on the instructor, three (5.0%) reported name calling, and one (1.7%) reported a digital system.
 
-Record accuracy is a significant concern. Nearly half of respondents (45.0%) reported they have been marked absent even though they attended class, while 28.3% reported no, and 26.7% were not sure. The 95% confidence interval for being marked absent while present is 33.1% to 57.5%.
+![Figure 2. Attendance recording methods](../analysis/figures/fig2_method.png)
 
-Confidence in manual record accuracy is low. Thirty-eight percent (38.3%) reported they are "not confident" that manual records accurately reflect who attended, 26.7% reported "neutral," 20.0% reported "not confident at all," 11.7% reported "confident," and only 3.3% reported "very confident." The mean confidence score was 2.4 on a 5-point scale (1=Not confident at all, 5=Very confident). Combining the bottom two categories, 58.3% (95% CI: 45.7%–69.9%) lack confidence in record accuracy.
+*Figure 2. Attendance recording methods reported by students (N = 60).*
 
-Correction difficulty compounds accuracy problems. When mistakes occur, 35.0% reported it is "difficult" to correct them, 18.3% reported "easy," 15.0% reported "neither easy nor difficult," 11.7% reported they have never needed to correct one, 11.7% reported "very difficult," and 8.3% reported "very easy." The mean score was 2.74 on a 5-point scale (1=Very easy, 5=Very difficult).
+When asked how long attendance usually takes in one class, 26 students (43.3%) selected more than 10 minutes. Fourteen (23.3%) said the time varies significantly, 11 (18.3%) selected 2–5 minutes, six (10.0%) selected 6–10 minutes, and three (5.0%) selected less than two minutes.
 
-## 3.6 Acceptance of Digital Attendance Systems (Research Question 3)
+![Figure 3. Attendance recording duration](../analysis/figures/fig3_duration.png)
 
-Student acceptance of digital attendance is strong. When asked which attendance method they would prefer at AAU, 53.3% chose "Digital attendance," 23.3% chose "A combination of both," 13.3% chose "Traditional paper-based attendance," and 10.0% had "No preference." The 95% confidence interval for preferring digital is 40.9% to 65.4%. Combining those who prefer digital or a combination, 76.7% (95% CI: 64.6%–85.6%) favor some form of digital integration.
+*Figure 3. Time usually spent taking attendance per class (N = 60).*
 
-Improvement preferences align with digital solutions. The most desired improvements were automatic attendance recording (46.7%) and faster attendance recording (31.7%). Other preferences included immediate confirmation of attendance (8.3%), easy correction of mistakes (6.7%), better record storage (3.3%), and other suggestions (3.3%).
+### 3.3 Difficulties with Manual Attendance
 
-Perceived benefits of digital attendance focus on efficiency and accuracy. The most cited benefits were less time spent taking attendance (35.0%) and more accurate attendance records (35.0%). Additional benefits included easier access to attendance history (13.3%), faster attendance management for instructors (8.3%), and fewer recording mistakes (8.3%).
+Students could select more than one difficulty. The most frequently selected problem was that attendance takes too much class time (41.7%). Other commonly reported problems were attendance sheets being lost or unavailable (38.3%), another student’s attendance being recorded incorrectly (36.7%), difficulty correcting mistakes (30.0%), and a student’s name being missed (26.7%). Sixteen students (26.7%) selected that they had not experienced any difficulties.
 
-## 3.7 Implementation Barriers (Research Question 4)
+Because this was a multiple-response question, the percentages are not expected to total 100%.
 
-The primary concern about digital attendance is infrastructure. Internet connectivity problems were identified as the biggest concern by 38.3% of respondents (95% CI: 27.1%–51.0%). Other major concerns included technical failures (23.3%), privacy and security of student information (15.0%), and having no major concerns (15.0%). Less frequently cited concerns were incorrect automatic records (5.0%) and lack of familiarity with the system (3.3%).
+![Figure 4. Difficulties with manual attendance](../analysis/figures/fig4_difficulties.png)
 
-Open-ended suggestions (n=17 usable responses) revealed additional implementation considerations. The most common themes were:
+*Figure 4. Difficulties reported with manual attendance; multiple responses were allowed (N = 60).*
 
-- Biometric/QR methods (face scan, QR code, authentication) – 35.3%
-- Speed, automation, and accuracy – 29.4%
-- Absence/sick-leave submission features – 11.8%
-- Anti-proxy/fraud prevention measures – 5.9%
-- Connectivity/availability requirements – 5.9%
-- Usability and user interface – 5.9%
+### 3.4 Classroom Interruption and Learning Time
 
-These qualitative responses suggest students want specific technical features (biometrics, QR codes), practical functionality (absence submission, fraud prevention), and attention to infrastructure and usability.
+Responses about interruption were mixed. Twenty students (33.3%) said attendance-taking rarely interrupts the beginning of class, 16 (26.7%) said sometimes, 12 (20.0%) said often, seven (11.7%) said never, and five (8.3%) said very often. The mean score was 2.80 on a five-point scale, where 1 represented never and 5 represented very often.
 
-# 4. Discussion
+When asked how much manual attendance affects available learning time, 17 students (28.3%) selected not at all, 17 (28.3%) selected moderately, 14 (23.3%) selected slightly, seven (11.7%) selected significantly, and five (8.3%) selected very significantly. The mean score was 2.48 on the five-point scale.
 
-## 4.1 Manual Attendance Challenges
+The survey also asked about delays in starting lessons: 30.0% reported that this happened occasionally, 26.7% rarely, 18.3% never, 13.3% frequently, and 11.7% were unsure. These responses should be interpreted alongside the pilot report’s note that attendance sheets may be passed around after a lesson has already begun.
 
-The findings confirm that manual attendance systems at AAU face significant operational challenges. The fact that 43.3% of respondents report attendance taking more than 10 minutes per class represents a substantial instructional time cost. When aggregated across multiple classes and instructors, this time loss could meaningfully reduce effective teaching and learning time. This finding aligns with broader concerns about administrative overhead in educational settings, where manual processes compete with instructional priorities.
+### 3.5 Attendance Accuracy and Correction of Mistakes
 
-The reported difficulties—time consumption, lost sheets, proxy recording, and correction challenges—suggest systemic issues with paper-based workflows. The 36.7% reporting proxy recording (another student's attendance recorded incorrectly) indicates potential academic integrity concerns. This is particularly relevant in contexts where attendance contributes to grades or eligibility assessments.
+Twenty-seven students (45.0%) said they had been marked absent even though they attended class. Seventeen (28.3%) said this had not happened, while 16 (26.7%) were unsure. The estimated 95% confidence interval for the proportion answering yes was 33.1% to 57.5%.
 
-## 4.2 Impact on Instructional Time
+For confidence in the accuracy of manual records, 23 students (38.3%) selected not confident and 12 (20.0%) selected not confident at all. Sixteen (26.7%) were neutral, seven (11.7%) were confident, and two (3.3%) were very confident. Together, the two lower-confidence categories account for 58.3% of respondents. This result is reported because the question appears in the collected 16-question dataset, although the pilot revision report says it was intended to be removed.
 
-While perceptions of attendance's impact on learning time were mixed, the pattern suggests meaningful disruption for a substantial minority. The mean scores for interruption frequency (2.8/5) and learning time impact (2.48/5) indicate moderate concern overall. However, the 30% reporting occasional delays in starting lessons and the 20% reporting significant or very significant impact on learning time represent a non-trivial educational cost.
+Regarding correction of mistakes, 21 students (35.0%) said corrections were difficult and seven (11.7%) said very difficult. Eleven (18.3%) said easy, nine (15.0%) selected neither easy nor difficult, five (8.3%) said very easy, and seven (11.7%) had never needed to correct a mistake. Among the 53 respondents who gave an ease/difficulty rating, the mean score was 2.74 when coded from 1 (very easy) to 5 (very difficult).
 
-It is noteworthy that 26.7% of respondents reported no difficulties with manual attendance. This variation may reflect differences in instructor practices, class sizes, or departmental policies. Some instructors may have developed efficient manual workflows that mitigate the problems reported elsewhere. This heterogeneity suggests that process improvements at the instructor level could partially address current challenges even before technological solutions are implemented.
+![Figure 5. Student ratings](../analysis/figures/fig5_likert.png)
 
-## 4.3 Record Accuracy Concerns
+*Figure 5. Student ratings of interruption, learning-time impact, and confidence in manual records.*
 
-The low confidence in manual record accuracy is a critical finding. With 58.3% lacking confidence (combining "not confident" and "not confident at all") and 45% reporting they have been marked absent despite attending, the current system appears to produce significant errors. These errors have practical consequences: students may face unfair penalties, instructors may make incorrect assessments, and institutional records may be unreliable.
+### 3.6 Student Views on Digital Attendance
 
-The difficulty of correcting mistakes (35% reporting correction as "difficult" or "very difficult") compounds this problem. When corrections are cumbersome, errors persist, and students may become resigned to inaccuracies. This creates a negative feedback cycle where low accuracy leads to low trust, which reduces motivation to maintain or improve the system.
+Thirty-two students (53.3%) preferred digital attendance, while 14 (23.3%) preferred a combination of digital and manual methods. Eight (13.3%) preferred traditional paper-based attendance and six (10.0%) had no preference. In total, 46 respondents (76.7%) preferred either digital attendance or a combined approach. The 95% confidence interval for this combined proportion was 64.6% to 85.6%.
 
-## 4.4 Strong Acceptance of Digital Solutions
+![Figure 6. Preferred attendance method](../analysis/figures/fig6_preference.png)
 
-The strong preference for digital attendance (53.3% preferring digital, 23.3% preferring a combination, totaling 76.7%) indicates that students see digital systems as a solution to current problems. This acceptance is not abstract—it is tied to specific perceived benefits: less time spent (35%) and more accurate records (35%). These directly address the most commonly reported manual system challenges.
+*Figure 6. Preferred attendance method at AAU (N = 60).*
 
-The preference for automatic recording (46.7%) and faster recording (31.7%) as improvements further confirms that time and efficiency are primary concerns. Students appear to want a system that minimizes administrative overhead while maximizing accuracy.
+The most frequently selected improvement was automatic attendance recording (46.7%), followed by faster attendance recording (31.7%). Students also mentioned immediate confirmation (8.3%) and easier correction of mistakes (6.7%).
 
-## 4.5 Implementation Barriers and Infrastructure
+When asked about the main expected benefit, students most often selected less time spent taking attendance (35.0%) and more accurate records (35.0%).
 
-The primary barrier identified—internet connectivity (38.3%)—is a realistic constraint in the Ethiopian context. Digital attendance systems typically require network access for real-time verification, cloud storage, or synchronization. If connectivity is unreliable, attendance systems may fail, creating new problems rather than solving existing ones.
+### 3.7 Concerns About Introducing Digital Attendance
 
-Technical failures (23.3%) and privacy concerns (15.0%) are also significant. Technical failures could undermine trust in a new system, especially if students experience the same accuracy problems they currently face with manual methods. Privacy concerns reflect broader societal discussions about data collection, surveillance, and the security of personal information in educational institutions.
+Internet connectivity was the most frequently selected concern, reported by 23 students (38.3%). Fourteen (23.3%) selected technical failures, nine (15.0%) selected privacy and security of student information, and nine (15.0%) reported no major concern. Three (5.0%) were concerned about incorrect automatic records, and two (3.3%) selected lack of familiarity. The 95% confidence interval for identifying connectivity as the main concern was 27.1% to 51.0%.
 
-## 4.6 Qualitative Insights on Implementation
+![Figure 7. Main concerns about digital attendance](../analysis/figures/fig7_concerns.png)
 
-The open-ended responses provide practical guidance for system design. The emphasis on biometric/QR methods (35.3%) suggests students want modern, automated approaches that reduce human error. The focus on speed, automation, and accuracy (29.4%) reinforces the quantitative findings about efficiency priorities.
+*Figure 7. Main concerns about introducing digital attendance (N = 60).*
 
-The requests for absence/sick-leave submission features (11.8%) and anti-proxy measures (5.9%) indicate that students want comprehensive attendance management, not just recording. These features address legitimate use cases: legitimate absences should be easily documented, and proxy attendance should be prevented to maintain integrity.
+### 3.8 Themes from Student Open-Ended Responses
 
-## 4.7 Limitations
+Seventeen student responses to the final open-ended question were considered usable for thematic coding. Six responses (35.3%) mentioned biometric or QR-based methods, including face scanning, QR codes, or authentication. Five (29.4%) focused on speed, automation, or accuracy. Two (11.8%) requested absence or sick-leave submission features. One response each (5.9%) raised anti-proxy measures, connectivity or availability, and usability or interface design. One additional response was not assigned to the listed themes.
 
-Several limitations affect the interpretation of these findings. First, the sample of 60 students is modest and may not represent all AAU departments or student populations. The convenience sampling method means respondents were not randomly selected, potentially introducing selection bias. Students who have experienced attendance problems may have been more motivated to participate.
+These are themes from a small set of open-ended answers and should not be treated as estimates of all students’ views.
 
-Second, the sample included only students, not instructors. Instructor perspectives on time use, accuracy, and digital acceptance may differ. Instructors bear the administrative burden of attendance management and may prioritize different features or have different concerns about implementation.
+### 3.9 Instructor Questionnaire Results
 
-Third, self-reported perceptions may not perfectly reflect actual behavior or objective time measurements. Students' estimates of attendance duration or frequency of errors may be influenced by recent experiences or general frustration rather than systematic observation.
+Three instructors completed the instructor questionnaire. All three reported using a combination of attendance methods. Two said attendance recording usually takes 6–10 minutes per class, while one reported more than 10 minutes.
 
-Fourth, the cross-sectional design captures a single point in time. Attendance practices, technology availability, and student attitudes may evolve, particularly if AAU implements new systems or policies.
+All three said they often experience difficulties with manual attendance, often encounter errors or disagreements, find it difficult to correct mistakes, and believe manual attendance causes a significant delay to teaching time.
 
-Finally, the study did not collect data on departmental differences, class size variations, or instructor-specific practices. These factors likely influence both current challenges and the feasibility of digital solutions.
+| Instructor item | Responses from the 3 instructors |
+|---|---|
+| Current method | 3 of 3: a combination of methods |
+| Time spent per class | 2 of 3: 6–10 minutes; 1 of 3: more than 10 minutes |
+| Manual attendance difficulties | 3 of 3: often |
+| Errors or disagreements | 3 of 3: often |
+| Correcting mistakes | 3 of 3: difficult |
+| Effect on teaching time | 3 of 3: significant delay |
+| Main implementation concerns | 3 of 3 mentioned internet connectivity; 3 of 3 mentioned technical failures; 2 of 3 mentioned privacy and security |
 
-# 5. Conclusion and Recommendations
+All three instructors selected fast attendance recording and automatic attendance record storage as useful digital features. Some also selected access to attendance history and reports, easy correction, immediate confirmation, or support for large classes.
 
-## 5.1 Conclusion
+Their written recommendations included QR-code or biometric verification, student access to attendance records, and real-time absence notifications. Because only three instructors responded, these findings are descriptive and cannot be generalized to the wider instructor population.
 
-This study assessed the challenges of manual attendance management and the potential benefits of digital attendance systems at Addis Ababa University. The findings reveal significant problems with current manual practices: attendance often takes more than 10 minutes per class, records suffer from accuracy issues (45% of respondents report being marked absent despite attending), and correction processes are difficult. Nearly 60% of students lack confidence in manual record accuracy.
+---
 
-Despite these challenges, student acceptance of digital attendance is strong. Over three-quarters (76.7%) prefer digital attendance or a combination of digital and manual methods. Students primarily value time savings and improved accuracy, which directly address the most pressing manual system problems.
+## 4. Discussion
 
-However, implementation faces real barriers. Internet connectivity is the top concern (38.3%), followed by technical failures (23.3%) and privacy concerns (15.0%). These constraints must be addressed for any digital system to succeed. Qualitative responses indicate students want specific features including biometric/QR methods, absence submission capabilities, and anti-proxy measures.
+### 4.1 Manual Attendance Takes Time and Creates Practical Difficulties
 
-## 5.2 Recommendations
+The student and instructor responses point to a similar concern: attendance recording takes time and can interrupt teaching activities. More than four in ten students reported that the process usually takes over ten minutes, and all three instructors reported spending at least six minutes per class.
 
-Based on the findings, the following recommendations are proposed for AAU:
+Students also identified missing sheets, recording mistakes, and difficulty correcting errors. These findings suggest that the problems are not limited to one step in the process; they can affect recording, storing, checking, and correcting attendance information.
 
-1. **Pilot digital attendance in selected departments before university-wide adoption.** Given the strong student preference (76.7% favoring digital or combined approaches) but significant infrastructure concerns, a phased pilot allows testing of technical feasibility, user acceptance, and actual time savings while limiting risk.
+### 4.2 Perceived Effects on Classroom Time
 
-2. **Design for offline or low-connectivity operation.** With 38.3% identifying internet connectivity as the primary concern, the system should support local data storage with synchronization when connectivity is available. This ensures reliability even during network outages.
+Students did not all experience the same level of interruption. Some said attendance rarely or never interrupts class, while others reported that it happens often. In contrast, all three instructor respondents said manual attendance causes a significant delay to teaching time.
 
-3. **Implement biometric or QR-based verification methods.** The qualitative findings (35.3% of open-ended responses) and quantitative preference for automatic recording (46.7%) indicate students want automated verification that reduces human error and proxy attendance.
+This difference may reflect the different roles of students and instructors: instructors are responsible for completing the record, while students experience the process as one part of the class. The small instructor sample means this comparison should be treated cautiously.
 
-4. **Include absence and sick-leave submission features.** The 11.8% of qualitative responses requesting this feature suggests students want comprehensive attendance management, not just presence recording. A digital system should streamline legitimate absence documentation.
+### 4.3 Accuracy and the Ability to Correct Mistakes
 
-5. **Develop clear correction and appeal procedures.** Given that 35% of respondents find correcting manual mistakes difficult, the digital system must provide easy, transparent correction mechanisms with clear audit trails to maintain trust.
+The finding that 45.0% of students had been marked absent despite attending indicates that inaccurate records are a concern for a substantial share of respondents. More than half also expressed low confidence in the accuracy of manual records.
 
-6. **Establish robust privacy and data security policies.** With 15% of students citing privacy as a major concern, AAU should develop clear policies on data retention, access controls, and student rights regarding their attendance data before implementation.
+The instructor responses support the concern about errors: all three instructors said they often encounter errors or disagreements and find corrections difficult. Together, these results point to the importance of clear correction procedures, whether attendance remains manual or a digital system is introduced.
 
-7. **Provide comprehensive training for both instructors and students.** To address the 3.3% concerned about lack of familiarity and ensure smooth adoption, training should cover system use, troubleshooting, and privacy practices.
+### 4.4 Interest in Digital Attendance
 
-8. **Maintain a manual fallback option.** Given concerns about technical failures (23.3%), instructors should have a reliable manual backup procedure for use during system outages or for students with device limitations.
+Most students preferred either a digital method or a combination of digital and manual attendance. Students’ most frequently selected expected benefits—saving time and improving accuracy—are closely related to the difficulties they reported with current practices.
 
-9. **Measure and report on implementation outcomes.** During and after pilot implementation, AAU should track actual time savings, error rates, user satisfaction, and system reliability to evaluate success and inform expansion decisions.
+Instructors also identified fast recording and automatic storage as useful features. This provides a reasonable basis for considering a digital option, but preference alone does not demonstrate that a particular technology will work reliably or fairly in every classroom.
 
-10. **Consider instructor perspectives in system design.** This study focused on student experiences. Future assessment should include instructor views on administrative burden, grading integration, and classroom management to ensure the system meets all stakeholder needs.
+### 4.5 Implementation Barriers
 
-# 6. Limitations
+Internet connectivity and technical failures were the most common concerns among both students and instructors. A digital system that depends entirely on continuous internet access could create new problems when connectivity is weak.
 
-This study has several limitations that should be considered when interpreting the findings:
+Privacy and security also matter because attendance records are linked to individual students. Any future system should explain what information is collected, who can access it, how long it is retained, and how students can challenge an incorrect record.
 
-1. **Sample size and representativeness:** The sample of 60 students is modest and may not represent all AAU departments, year levels, or student populations. The convenience sampling method means respondents were not randomly selected, potentially introducing selection bias.
+### 4.6 Interpreting the Pilot Study and Instrument Mismatch
 
-2. **Single stakeholder perspective:** The study included only student respondents. Instructor perspectives on time use, accuracy, administrative burden, and digital acceptance may differ significantly. Instructors bear the primary responsibility for attendance management and may prioritize different features or have different concerns about implementation.
+The pilot study improved the form’s layout and reduced the questionnaire from 20 to 16 questions. However, the pilot report’s recorded removal of the lesson-delay and confidence questions does not match the 16-question survey dataset, which includes both.
 
-3. **Self-reported data:** All measures are based on student self-report rather than objective observation. Estimates of attendance duration, frequency of errors, and impact on learning time may be influenced by recent experiences, general frustration, or recall bias rather than systematic measurement.
+This inconsistency affects how the instrument history should be described, but it does not mean the 60 collected responses should be discarded. The report therefore presents the responses as recorded and identifies the mismatch for the group to verify against the live form and final questionnaire file.
 
-4. **Cross-sectional design:** The study captures a single point in time. Attendance practices, technology availability, and student attitudes may evolve, particularly if AAU implements new systems or policies. Longitudinal data would better track changes over time.
+### 4.7 Overall Implications
 
-5. **Lack of contextual data:** The study did not collect data on departmental differences, class size variations, instructor-specific practices, or course type differences. These factors likely influence both current challenges and the feasibility of digital solutions.
+The findings support considering a small, carefully monitored digital attendance pilot rather than moving immediately to a university-wide system. A pilot could compare the time required, the number of recording errors, the ease of correcting mistakes, system availability, and user experience.
 
-6. **Inability to infer causation:** The findings identify associations and perceptions but cannot establish causal relationships between attendance methods and outcomes such as learning efficiency or academic performance.
+It should also include a manual fallback and accessible alternatives for students who do not have reliable devices or connectivity. The study does not establish that digital attendance will reduce academic time wastage; it identifies reported problems and stakeholder preferences that a future implementation could test.
 
-7. **Potential response bias:** Students who have experienced significant attendance problems may have been more motivated to participate, potentially over-representing the severity of challenges. Conversely, students satisfied with current systems may have been less likely to respond.
+---
 
-# References
+## 5. Conclusion and Recommendations
 
-Use the APA 7th-edition draft in `../references/references.md`. Add attendance-specific peer-reviewed studies and institutional sources used in the final report.
+### 5.1 Conclusion
 
-# Appendices
+This study examined experiences with manual attendance management and views about digital attendance at Addis Ababa University. Among the 60 student respondents, 43.3% said attendance usually takes more than ten minutes per class, 45.0% had been marked absent despite attending, and 58.3% expressed low confidence in the accuracy of manual records.
 
-- Questionnaire
-- Interview guide
-- Observation checklist
-- Codebook
-- Ethics statement
-- Pilot revision log
-- Cleaned anonymized dataset
+The three instructor responses also highlighted difficulties, recording errors, and the time required to manage attendance. At the same time, 76.7% of students preferred digital attendance or a combination of digital and manual methods. Connectivity, technical reliability, and privacy were the main concerns.
 
+These findings suggest that a digital system may be worth testing, but its effectiveness must be demonstrated through a practical pilot rather than assumed from participants’ preferences.
+
+### 5.2 Recommendations
+
+1. AAU should consider testing a digital attendance system in a limited number of classes before making a wider decision. The pilot should measure actual time taken, record accuracy, correction time, system availability, and user satisfaction.
+2. The system should be designed to work during temporary internet interruptions, for example by allowing secure local recording and later synchronization where technically feasible.
+3. Provide a manual backup procedure so attendance can still be recorded when a device, network, or system is unavailable.
+4. Give students and instructors clear instructions and practical training before the system is introduced.
+5. Create a transparent process for students to view their attendance records and request corrections when information is wrong.
+6. Protect student information through clear rules on data collection, access permissions, storage, retention, and security.
+7. Ensure that the system is usable by students who have limited access to smartphones, mobile data, or other required devices. Provide an equivalent alternative where necessary.
+8. Include instructors in the design and evaluation process, and collect a larger instructor sample in future research.
+9. Before submitting the final report, reconcile the pilot revision record with the final 16-question survey, especially the two items recorded as removed but still present in the collected survey dataset.
+
+---
+
+## 6. Limitations
+
+1. The student sample contains 60 responses and was obtained through a convenience approach. It may not represent all departments, year levels, or students at AAU.
+2. Only three instructors completed the instructor questionnaire. Their responses provide useful context but are too few to support broad conclusions about instructors.
+3. The data are based mainly on self-reported experiences and perceptions. Reported attendance duration and errors were not independently timed or verified through classroom observation.
+4. The supplied project folder contains interview and observation instruments but no completed interview transcripts or observation records. The findings therefore rely on questionnaire data and open-ended survey answers.
+5. The study is cross-sectional and descriptive. It cannot establish that manual attendance causes a particular level of learning loss or that a digital system would reduce it.
+6. The pilot revision documents and the collected 16-question student survey do not fully agree about two questions. This instrument-record mismatch should be resolved and documented.
+7. The student sample is concentrated in Year III, which may affect the overall pattern of responses.
+
+---
+
+## 7. References
+
+Elo, S., Kääriäinen, M., Kanste, O., Pölkki, T., Utriainen, K., & Kyngäs, H. (2014). Qualitative content analysis: A focus on trustworthiness. *SAGE Open, 4*(1). https://doi.org/10.1177/2158244014522633
+
+Indulska, M., Hovorka, D. S., & Recker, J. (2012). Quantitative approaches to content analysis: Identifying conceptual drift across publication outlets. *European Journal of Information Systems, 21*(1), 49–69. https://doi.org/10.1057/ejis.2011.37
+
+Krippendorff, K. (2018). *Content analysis: An introduction to its methodology* (4th ed.). SAGE Publications.
+
+Myers, M. D. (2023). *Qualitative research in information systems*. Association for Information Systems. https://www.qual.auckland.ac.nz/
+
+Nili, A., Tate, M., Barros, A., & Johnstone, D. (2020). An approach for selecting and using a method of inter-coder reliability in information management research. *International Journal of Information Management, 54*, 102154. https://doi.org/10.1016/j.ijinfomgt.2020.102154
+
+Recker, J. (2022). *Quantitative research in information systems*. AISWorld. https://www.janrecker.com/quantitative-research-in-information-systems/
+
+---
+
+## 8. Appendices
+
+### Appendix A. Data Collection Instruments
+
+The project repository contains the student questionnaire, instructor questionnaire, interview guide, and classroom observation checklist. The student questionnaire used for the 60-response dataset contains 16 questions. The full instrument files should be attached to the submitted report in their final approved form.
+
+### Appendix B. Pilot Study Summary
+
+The pilot test involved 10 students. Three students commented on the one-page layout; more than five considered the questionnaire too long; two questioned the relevance of the lesson-delay item; and feedback also led to removal of the confidence-in-record-accuracy item according to the pilot report.
+
+The form was reorganized into four pages and reduced from 20 to 16 questions. The four additional candidate questions described in the revision document were separately reviewed and excluded; they were not the four items removed from the original questionnaire.
+
+### Appendix C. Data Files and Analysis Materials
+
+The project folder includes the original student survey export, cleaned anonymized student dataset, instructor questionnaire responses, descriptive analysis tables, selected cross-tabulations, and seven figures. These files provide the supporting material for the results presented in Section 3.
+
+Identifiable raw data and consent records should be stored securely and should not be included in a public submission.
+
+### Appendix D. Instrument Consistency Note
+
+The pilot testing report and revision record state that the lesson-delay question and the confidence-in-record-accuracy question were removed. However, the supplied 16-question main survey dataset contains responses to both items. This report retains those results because they are part of the actual dataset.
+
+The group should compare the live Google Form, the exported dataset, and the questionnaire attachment, then document which version was used for the main data collection.

@@ -1,0 +1,77 @@
+question,text,response,n,percent
+Q1,What is your current academic year?,Year III,44,73.3
+Q1,What is your current academic year?,Year II,8,13.3
+Q1,What is your current academic year?,Year IV,6,10.0
+Q1,What is your current academic year?,Year I,1,1.7
+Q1,What is your current academic year?,Year V or above,1,1.7
+Q2,How often do you attend university classes in a typical week?,3–4 days,32,53.3
+Q2,How often do you attend university classes in a typical week?,5 days,16,26.7
+Q2,How often do you attend university classes in a typical week?,1–2 days,11,18.3
+Q2,How often do you attend university classes in a typical week?,More than 5 days,1,1.7
+Q3,How is attendance usually recorded in your classes?,Paper attendance sheet,34,56.7
+Q3,How is attendance usually recorded in your classes?,Students sign an attendance list,11,18.3
+Q3,How is attendance usually recorded in your classes?,Different methods depending on the instructor,11,18.3
+Q3,How is attendance usually recorded in your classes?,Instructor calls students' names,3,5.0
+Q3,How is attendance usually recorded in your classes?,Digital system,1,1.7
+Q4,Approximately how long does attendance-taking usually take in one class?,More than 10 minutes,26,43.3
+Q4,Approximately how long does attendance-taking usually take in one class?,It varies significantly,14,23.3
+Q4,Approximately how long does attendance-taking usually take in one class?,2–5 minutes,11,18.3
+Q4,Approximately how long does attendance-taking usually take in one class?,6–10 minutes,6,10.0
+Q4,Approximately how long does attendance-taking usually take in one class?,Less than 2 minutes,3,5.0
+Q5,How often does attendance-taking interrupt the beginning of your class?,Rarely,20,33.3
+Q5,How often does attendance-taking interrupt the beginning of your class?,Sometimes,16,26.7
+Q5,How often does attendance-taking interrupt the beginning of your class?,Often,12,20.0
+Q5,How often does attendance-taking interrupt the beginning of your class?,Never,7,11.7
+Q5,How often does attendance-taking interrupt the beginning of your class?,Very often,5,8.3
+Q7,Have you ever experienced a situation where attendance-taking caused a delay in starting a lesson?,"Yes, occasionally",18,30.0
+Q7,Have you ever experienced a situation where attendance-taking caused a delay in starting a lesson?,Rarely,16,26.7
+Q7,Have you ever experienced a situation where attendance-taking caused a delay in starting a lesson?,Never,11,18.3
+Q7,Have you ever experienced a situation where attendance-taking caused a delay in starting a lesson?,"Yes, frequently",8,13.3
+Q7,Have you ever experienced a situation where attendance-taking caused a delay in starting a lesson?,Not sure,7,11.7
+Q8,How much do you think manual attendance affects your available learning time?,Not at all,17,28.3
+Q8,How much do you think manual attendance affects your available learning time?,Moderately,17,28.3
+Q8,How much do you think manual attendance affects your available learning time?,Slightly,14,23.3
+Q8,How much do you think manual attendance affects your available learning time?,Significantly,7,11.7
+Q8,How much do you think manual attendance affects your available learning time?,Very significantly,5,8.3
+Q9,Have you ever been marked absent even though you attended class?,Yes,27,45.0
+Q9,Have you ever been marked absent even though you attended class?,No,17,28.3
+Q9,Have you ever been marked absent even though you attended class?,Not sure,16,26.7
+Q10,How easy is it to correct an attendance mistake when one occurs?,Difficult,21,35.0
+Q10,How easy is it to correct an attendance mistake when one occurs?,Easy,11,18.3
+Q10,How easy is it to correct an attendance mistake when one occurs?,Neither easy nor difficult,9,15.0
+Q10,How easy is it to correct an attendance mistake when one occurs?,I have never needed to correct one,7,11.7
+Q10,How easy is it to correct an attendance mistake when one occurs?,Very difficult,7,11.7
+Q10,How easy is it to correct an attendance mistake when one occurs?,Very easy,5,8.3
+Q11,How confident are you that manual attendance records accurately reflect who attended class?,Not confident,23,38.3
+Q11,How confident are you that manual attendance records accurately reflect who attended class?,Neutral,16,26.7
+Q11,How confident are you that manual attendance records accurately reflect who attended class?,Not confident at all,12,20.0
+Q11,How confident are you that manual attendance records accurately reflect who attended class?,Confident,7,11.7
+Q11,How confident are you that manual attendance records accurately reflect who attended class?,Very confident,2,3.3
+Q12,Which improvement would make attendance records more reliable?,Automatic attendance recording,28,46.7
+Q12,Which improvement would make attendance records more reliable?,Faster attendance recording,19,31.7
+Q12,Which improvement would make attendance records more reliable?,Immediate confirmation of attendance,5,8.3
+Q12,Which improvement would make attendance records more reliable?,Easy correction of mistakes,4,6.7
+Q12,Which improvement would make attendance records more reliable?,Other,2,3.3
+Q12,Which improvement would make attendance records more reliable?,Better attendance record storage,2,3.3
+Q13,What potential benefit of digital attendance interests you most?,Less time spent taking attendance,21,35.0
+Q13,What potential benefit of digital attendance interests you most?,More accurate attendance records,21,35.0
+Q13,What potential benefit of digital attendance interests you most?,Easier access to attendance history,8,13.3
+Q13,What potential benefit of digital attendance interests you most?,Faster attendance management for instructors,5,8.3
+Q13,What potential benefit of digital attendance interests you most?,Fewer recording mistakes,5,8.3
+Q14,What would be your biggest concern about using a digital attendance system?,Internet connectivity problems,23,38.3
+Q14,What would be your biggest concern about using a digital attendance system?,Technical failures,14,23.3
+Q14,What would be your biggest concern about using a digital attendance system?,I have no major concerns,9,15.0
+Q14,What would be your biggest concern about using a digital attendance system?,Privacy and security of student information,9,15.0
+Q14,What would be your biggest concern about using a digital attendance system?,Incorrect automatic attendance records,3,5.0
+Q14,What would be your biggest concern about using a digital attendance system?,Lack of familiarity with the system,2,3.3
+Q15,Which attendance method would you prefer at AAU?,Digital attendance,32,53.3
+Q15,Which attendance method would you prefer at AAU?,A combination of both,14,23.3
+Q15,Which attendance method would you prefer at AAU?,Traditional paper-based attendance,8,13.3
+Q15,Which attendance method would you prefer at AAU?,No preference,6,10.0
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),attendance_takes_too_much_class_time,25,41.7
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),attendance_sheets_are_sometimes_lost_or_,23,38.3
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),another_student_s_attendance_may_be_reco,22,36.7
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),it_is_difficult_to_correct_attendance_mi,18,30.0
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),i_have_not_experienced_any_difficulties,16,26.7
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),my_name_is_sometimes_missed,16,26.7
+Q6,What difficulties have you experienced with manual attendance? (Select all that apply),other,4,6.7

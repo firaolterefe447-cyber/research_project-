@@ -1,0 +1,18 @@
+respondent_id,q16,"Biometric/QR methods (face scan, QR, authentication)",Speed / automation / accuracy,Absence/sick-leave submission,Anti-proxy / fraud prevention,Connectivity / availability,Usability (UI),uncoded
+R001,using the QR-code or the face scan attendance management system,1,0,0,0,0,0,0
+R005,Qr code,1,0,0,0,0,0,0
+R013,Face scan,1,0,0,0,0,0,0
+R016,There must be a feature that prevents students from taking their friends' attendance in the absence of the other student.,0,0,0,1,0,0,0
+R018,allowing sick leave upload,0,0,1,0,0,0,0
+R027,being able to use faster and accurate attendance system,0,1,0,0,0,0,0
+R030,UI,0,0,0,0,0,1,0
+R031,I want the system to take me very few second compared to manually writing my name to the paper,0,1,0,0,0,0,0
+R032,automation,0,1,0,0,0,0,0
+R035,A way to submit an absent request for the lecturer and submit document like sick leave,0,0,1,0,0,0,0
+R046,Real time attendance tracking feature that allows students to check their attendance records and receive notifications whenever they are marked absent,0,1,0,0,0,0,0
+R049,Qr code,1,0,0,0,0,0,0
+R050,fast accessibility should not be slow like the portal.,0,1,0,0,0,0,0
+R056,available internet,0,0,0,0,1,0,0
+R057,authentication based system,1,0,0,0,0,0,0
+R058,FAcial recognition,1,0,0,0,0,0,0
+R059,"it's hard for Student need absent, but its better to make like scanner on the entry door.",0,0,0,0,0,0,1

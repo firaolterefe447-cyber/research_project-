@@ -1,0 +1,7 @@
+test,chi2,df,p,cramers_v,pct_cells_expected_lt5,note
+Year group x prefers digital/combined,1.431,2,0.4889,0.154,33.3,interpret with caution
+Recording method x marked absent while present,5.993,8,0.648,0.223,80.0,interpret with caution
+Time taken x preferred method,9.931,12,0.622,0.235,80.0,interpret with caution
+Marked absent x preferred method,4.06,6,0.6685,0.184,66.7,interpret with caution
+Q11 confidence: marked absent Yes vs No (Mann-Whitney),187.5,,0.3018,0.183,,"median Yes=2.0, No=3.0; effect=rank-biserial"
+Spearman Q5 interruption vs Q8 learning-time impact,0.704,,0.0,,,chi2 column holds rho
